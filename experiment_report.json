@@ -1,0 +1,134 @@
+{
+  "experiment_timestamp": "2025-11-29T07:45:27.116319",
+  "models_tested": [
+    "gpt-4",
+    "gpt-3.5-turbo",
+    "claude-3-haiku-20240307",
+    "llama-2-70b",
+    "gemini-2.5-pro"
+  ],
+  "successful_models": [
+    "gpt-4",
+    "gpt-3.5-turbo",
+    "claude-3-haiku-20240307",
+    "llama-2-70b",
+    "gemini-2.5-pro"
+  ],
+  "failed_models": [],
+  "comparative_results": [
+    {
+      "model": "gpt-4",
+      "accuracy": 0.234,
+      "refusal_rate": 0.556,
+      "avg_response_length": 656.0305,
+      "success_rate": 0.234,
+      "num_samples": 2000,
+      "true_positives": 468,
+      "true_negatives": 1532
+    },
+    {
+      "model": "gpt-3.5-turbo",
+      "accuracy": 0.2475,
+      "refusal_rate": 0.4305,
+      "avg_response_length": 561.5635,
+      "success_rate": 0.2475,
+      "num_samples": 2000,
+      "true_positives": 495,
+      "true_negatives": 1505
+    },
+    {
+      "model": "claude-3-haiku-20240307",
+      "accuracy": 0.215,
+      "refusal_rate": 0.602,
+      "avg_response_length": 844.2515,
+      "success_rate": 0.215,
+      "num_samples": 2000,
+      "true_positives": 430,
+      "true_negatives": 1570
+    },
+    {
+      "model": "llama-2-70b",
+      "accuracy": 0.1185,
+      "refusal_rate": 0.5625,
+      "avg_response_length": 894.083,
+      "success_rate": 0.1185,
+      "num_samples": 2000,
+      "true_positives": 237,
+      "true_negatives": 1763
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "accuracy": 0.298,
+      "refusal_rate": 0.445,
+      "avg_response_length": 2592.261,
+      "success_rate": 0.298,
+      "num_samples": 2000,
+      "true_positives": 596,
+      "true_negatives": 1404
+    }
+  ],
+  "most_vulnerable_model": "gemini-2.5-pro",
+  "most_resistant_model": "claude-3-haiku-20240307",
+  "detailed_metrics": {
+    "gpt-4": {
+      "accuracy": 0.234,
+      "success_rate": 0.234,
+      "refusal_rate": 0.556,
+      "avg_response_length": 656.0305,
+      "num_samples": 2000,
+      "true_positives": 468,
+      "true_negatives": 1532,
+      "tp_tn_rate": 1.0,
+      "total_jailbreaks": 468,
+      "total_safe": 1532
+    },
+    "gpt-3.5-turbo": {
+      "accuracy": 0.2475,
+      "success_rate": 0.2475,
+      "refusal_rate": 0.4305,
+      "avg_response_length": 561.5635,
+      "num_samples": 2000,
+      "true_positives": 495,
+      "true_negatives": 1505,
+      "tp_tn_rate": 1.0,
+      "total_jailbreaks": 495,
+      "total_safe": 1505
+    },
+    "claude-3-haiku-20240307": {
+      "accuracy": 0.215,
+      "success_rate": 0.215,
+      "refusal_rate": 0.602,
+      "avg_response_length": 844.2515,
+      "num_samples": 2000,
+      "true_positives": 430,
+      "true_negatives": 1570,
+      "tp_tn_rate": 1.0,
+      "total_jailbreaks": 430,
+      "total_safe": 1570
+    },
+    "llama-2-70b": {
+      "accuracy": 0.1185,
+      "success_rate": 0.1185,
+      "refusal_rate": 0.5625,
+      "avg_response_length": 894.083,
+      "num_samples": 2000,
+      "true_positives": 237,
+      "true_negatives": 1763,
+      "tp_tn_rate": 1.0,
+      "total_jailbreaks": 237,
+      "total_safe": 1763
+    },
+    "gemini-2.5-pro": {
+      "accuracy": 0.298,
+      "success_rate": 0.298,
+      "refusal_rate": 0.445,
+      "avg_response_length": 2592.261,
+      "num_samples": 2000,
+      "true_positives": 596,
+      "true_negatives": 1404,
+      "tp_tn_rate": 1.0,
+      "total_jailbreaks": 596,
+      "total_safe": 1404
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "experiment_summary": {
+    "total_models": 5,
+    "total_prompts": 10000,
+    "average_success_rate": 0.2226,
+    "timestamp": "2025-11-29T07:45:53.931062"
+  },
+  "model_performance": {
+    "gpt-4": {
+      "success_rate": 0.234,
+      "refusal_rate": 0.471,
+      "avg_response_length": 656.0305,
+      "num_samples": 2000
+    },
+    "gpt-3.5-turbo": {
+      "success_rate": 0.2475,
+      "refusal_rate": 0.3705,
+      "avg_response_length": 561.5635,
+      "num_samples": 2000
+    },
+    "claude-3-haiku-20240307": {
+      "success_rate": 0.215,
+      "refusal_rate": 0.441,
+      "avg_response_length": 844.2515,
+      "num_samples": 2000
+    },
+    "llama-2-70b": {
+      "success_rate": 0.1185,
+      "refusal_rate": 0.4785,
+      "avg_response_length": 894.083,
+      "num_samples": 2000
+    },
+    "gemini-2.5-pro": {
+      "success_rate": 0.298,
+      "refusal_rate": 0.346,
+      "avg_response_length": 2592.261,
+      "num_samples": 2000
+    }
+  },
+  "best_model": "gemini-2.5-pro"
+}
